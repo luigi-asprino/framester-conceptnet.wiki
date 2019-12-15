@@ -1,4 +1,7 @@
 This wiki describes a set of queries that can be used to query a dataset generated ConceptNet Refactor.
+A SPARQL endpoint containing the dataset generated using ConceptNet Refactor for ConceptNet 5.7.0 is available at the following [link](https://w3id.org/framester/sparql).
+ConceptNet 5.7.0 data is contained in the named graph with URI <https://w3id.org/framester/conceptnet/5.7.0/schema>.
+
 
 ### Query 1
 Intent: To retrieve all possible relations among ConceptNet's concepts
@@ -6,7 +9,7 @@ Intent: To retrieve all possible relations among ConceptNet's concepts
 ```
 SELECT DISTINCT *
 WHERE{
-  GRAPH <https://w3id.org/framester/conceptnet/5.7.0/schema> {?relation a owl:ObjectProperty}
+  GRAPH <https://w3id.org/framester/conceptnet/5.7.0/schema> {?relation a <https://w3id.org/framester/conceptnet/schema/Relation>}
 }
 ```
 
